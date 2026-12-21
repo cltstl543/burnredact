@@ -1,0 +1,46 @@
+{
+  "name": "burnredact",
+  "version": "1.0.0",
+  "description": "True irreversible PDF & image privacy redaction + hidden metadata X-ray (EXIF, GPS, AI PNG prompts, PDF author/text layers). 100% offline in your browser or zero-dependency CLI.",
+  "type": "module",
+  "bin": {
+    "burnredact": "./bin/burnredact.js"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./jpeg": "./src/jpeg-exif.js",
+    "./png": "./src/png-chunks.js",
+    "./pdf": "./src/pdf-inspector.js",
+    "./pii": "./src/pii-scanner.js",
+    "./pdf-builder": "./src/pdf-builder.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build:web": "node scripts/build-web.js"
+  },
+  "keywords": [
+    "privacy",
+    "redaction",
+    "pdf-redaction",
+    "exif",
+    "gps-remover",
+    "metadata-remover",
+    "pii",
+    "offline",
+    "security",
+    "forensics",
+    "zero-dependencies",
+    "cli"
+  ],
+  "author": "cltstl543",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cltstl543/burnredact.git"
+  },
+  "homepage": "https://cltstl543.github.io/burnredact/"
+}
